@@ -19,12 +19,13 @@ html {
 
 body {
     min-height: 100vh;
+
     background:
         linear-gradient(
             rgba(20, 15, 22, 0.62),
             rgba(20, 15, 22, 0.78)
         ),
-        url("../assets/images/sakura.png");
+        url("sakura.png");
 
     background-size: cover;
     background-position: center;
@@ -525,6 +526,10 @@ h1 {
 /* MOBILE */
 
 @media (max-width: 480px) {
+
+    body {
+        background-attachment: scroll;
+    }
 
     .welcome-message {
         font-size: 15px;

@@ -1,0 +1,321 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#171318">
+    <meta name="description" content="Madinam uchun kichkina sovg'a">
+
+    <title>Madinam 🤍</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="sakura-container" id="sakura-container"></div>
+
+    <!-- 1. WELCOME PAGE -->
+    <main class="page welcome-page" id="page-1">
+
+        <div class="top-heart">♡</div>
+
+        <p class="small-text">KICHKINA BIR SOVG‘A</p>
+
+        <h1>Madinam <span>🤍</span></h1>
+
+        <div class="gift-wrapper">
+            <img
+                src="assets/images/gift-box.png"
+                alt="Madinam uchun sovg‘a qutisi"
+                class="gift-image"
+            >
+        </div>
+
+        <p class="welcome-message">
+            Ba'zi tanishuvlar kutilmaganda boshlanadi,
+            ammo yoqimli xotiralarga aylanadi.
+        </p>
+
+        <button class="open-button" id="open-gift">
+            Sovg‘ani ochish <span>♡</span>
+        </button>
+
+        <p class="bottom-text">
+            Bir kichkina sovg‘a, bir chiroyli hikoya...
+        </p>
+
+    </main>
+
+
+    <!-- 2. STORY PAGE -->
+    <main class="page story-page hidden" id="page-2">
+
+        <div class="top-heart">♡</div>
+
+        <p class="small-text">BIRINCHI SAHIFA</p>
+
+        <h1>
+            Hikoyamiz
+            <span>boshlanishi</span>
+        </h1>
+
+        <div class="story-card">
+
+            <p class="story-date">
+                🌸 Hammasi oddiy bir suhbatdan...
+            </p>
+
+            <p>
+                Ba'zan eng chiroyli hikoyalar
+                oddiygina bir suhbatdan boshlanadi.
+            </p>
+
+            <p>
+                Sizning xafa ekaningizni bildirgan
+                Note'ingizga yozgan oddiygina
+                javobimdan boshlangan edi hammasi.
+            </p>
+
+            <div class="chat-memory">
+
+                <p class="chat-label">
+                    Birinchi suhbatimizdan 🤍
+                </p>
+
+                <div class="chat-message mine">
+                    Siqilmang, o‘tib ketadi.
+                </div>
+
+                <div class="chat-message hers">
+                    Shu o‘tib ketmayapti-da.
+                </div>
+
+            </div>
+
+            <p class="story-ending">
+                Va shu tariqa suhbatimiz davom etdi...
+            </p>
+
+        </div>
+
+        <button class="open-button" id="next-page">
+            Hikoyani davom ettirish <span>→</span>
+        </button>
+
+    </main>
+
+
+    <!-- 3. MEMORIES PAGE -->
+    <main class="page memories-page hidden" id="page-3">
+
+        <div class="top-heart">♡</div>
+
+        <p class="small-text">
+            MAYDA, AMMO QADRLI LAHZALAR
+        </p>
+
+        <h1>
+            Kichkina
+            <span>xotiralar</span>
+        </h1>
+
+        <p class="memories-intro">
+            Ba'zi lahzalar juda oddiy bo‘ladi.
+            Ammo negadir ular esda qoladi...
+        </p>
+
+        <div class="memory-list">
+
+            <div class="memory-card">
+                <div class="memory-icon">🥰</div>
+                <h2>Bir kichkina reaksiya</h2>
+                <p>
+                    Xabarlarimga qo‘ygan 🥰 reaksiyalaringiz.
+                    Balki siz uchun oddiydir, ammo men uchun
+                    yoqimli bir lahza edi.
+                </p>
+            </div>
+
+            <div class="memory-card">
+                <div class="memory-icon">🤍</div>
+                <h2>Yaxshi dam oling</h2>
+                <p>
+                    Birinchi marta «Yaxshi dam oling»
+                    deganingiz ham esimda. Oddiy so‘zlar,
+                    ammo yoqimli taassurot.
+                </p>
+            </div>
+
+            <div class="memory-card">
+                <div class="memory-icon">🌷</div>
+                <h2>Oddiy suhbatlar</h2>
+                <p>
+                    Ba'zan kun davomida bo‘lgan oddiy
+                    suhbatlarimiz ham kayfiyatimni
+                    ko‘tarishga yetardi.
+                </p>
+            </div>
+
+        </div>
+
+        <p class="memories-ending">
+            Eng chiroyli xotiralar hali oldinda bo‘lsin... ♡
+        </p>
+
+        <button class="open-button" id="next-to-letter">
+            Yana bir sahifa... <span>→</span>
+        </button>
+
+    </main>
+
+
+    <!-- 4. LETTER PAGE -->
+    <main class="page letter-page hidden" id="page-4">
+
+        <div class="top-heart">♡</div>
+
+        <p class="small-text">YURAKDAN YOZILGAN SO‘ZLAR</p>
+
+        <h1>
+            Sizga aytmoqchi
+            <span>bo‘lganlarim</span>
+        </h1>
+
+        <div class="letter-card">
+
+            <div class="letter-decoration">💌</div>
+
+            <p class="letter-greeting">
+                Madina, sizga bir narsani aytmoqchi edim.
+            </p>
+
+            <p>
+                Balki bu gaplarim biroz g‘alati tuyular, lekin siz bilan
+                tanishganimdan beri o‘zimda qandaydir o‘zgarish sezayapman.
+                Oxirgi paytlarda xayolimda juda ko‘p narsalar aylanardi,
+                ko‘p o‘ylanardim. Ammo siz bilan gaplasha boshlaganimdan
+                beri qandaydir iliqlik, xotirjamlik paydo bo‘ldi.
+            </p>
+
+            <p>
+                Bilmayman, bu qanday tuyg‘u, lekin kunlarim biroz
+                boshqacharoq o‘tayotgandek. Suhbatlarimiz, hazillaringiz
+                va oddiy hol-ahvol so‘rashlaringiz ham kayfiyatimga
+                yaxshi ta'sir qilyapti.
+            </p>
+
+            <p>
+                Sizdan hech qanday katta narsa kutmayman. Shunchaki
+                hayotimda paydo bo‘lganingiz va shu qisqa vaqt ichida
+                menga yaxshi kayfiyat ulashganingiz uchun rahmat
+                aytmoqchiman.
+            </p>
+
+            <p>
+                Balki hali bir-birimizni yaxshi tanimasmiz, oldinda
+                nimalar bo‘lishini ham bilmaymiz. Ammo siz bilan
+                tanishganimdan xursandman.
+            </p>
+
+            <p class="letter-ending">
+                O‘zingizni ehtiyot qiling, Madina 🤍
+            </p>
+
+            <div class="letter-footer">
+                <span>Samimiyat bilan ♡</span>
+            </div>
+
+        </div>
+
+        <button class="open-button" id="next-to-final">
+            Oxirgi sovg‘a... <span>🌸</span>
+        </button>
+
+    </main>
+
+
+    <!-- 5. FINAL GIFT PAGE -->
+    <main class="page final-page hidden" id="page-5">
+
+        <div class="top-heart">♡</div>
+
+        <p class="small-text">SIZ UCHUN KICHKINA SOVG‘A</p>
+
+        <h1>
+            Tezroq
+            <span>sog‘ayib keting!</span>
+        </h1>
+
+        <div class="final-illustration">
+            <img
+                src="assets/images/illustration.png"
+                alt="Sakura gullari va rasm daftar"
+            >
+        </div>
+
+        <div class="final-card">
+
+            <p>
+                O‘zingizni ehtiyot qiling, Madina.
+                Grippdan tezroq tuzalib, yana odatdagidek
+                quvnoq kunlaringizga qayting.
+            </p>
+
+            <p>
+                Sizga sog‘lik, ko‘p tabassum va
+                chiroyli kunlar tilayman.
+            </p>
+
+            <p class="final-dedication">
+                Eng qadrli Madinaga 💗
+            </p>
+
+        </div>
+
+        <div class="music-card">
+
+            <div class="music-icon">♫</div>
+
+            <h2>Siz uchun bir qo‘shiq</h2>
+
+            <p>
+                Bu qo‘shiq men uchun hayotimning soundtrackidek
+                bo‘lib qolgan. Siz ham eshitib ko‘ring.
+                Balki sizga ham yoqar. 🤍
+            </p>
+
+            <a
+                class="music-button"
+                href="https://youtu.be/2eOIgmE7ryk?si=pAZly8Lnk7sMjxPt"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Qo‘shiqni tinglash ♡
+            </a>
+
+        </div>
+
+        <p class="final-thanks">
+            Bu kichkina sayt siz uchun tayyorlangan sovg‘a edi.
+            Hayotimda borligingiz uchun katta rahmat!
+        </p>
+
+        <p class="final-signature">
+            Madinam 🤍
+        </p>
+
+    </main>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
